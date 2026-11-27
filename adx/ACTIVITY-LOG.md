@@ -167,7 +167,9 @@ Vodi se u zasebnom chatu „1.ADX-Jobs — CV po oglasu i case studiji” (https
 
 ### Razgovori
 
-Nema zakazanih razgovora. SolCrov je odbio prijavu nakon razgovora 07/10 (Dario, 12/10).
+**Cyber64 — ažurirano 27/11/2026:** reaktiviran izravni kontakt za B2B Marketing Expert; CV zatražen, slanje nije potvrđeno. Uvodni video poziv 30 min predložen za 30/11–04/12; termin nije potvrđen. Rola je u pripremi, još nije službeno otvorena. Nastavak je u Work (Found positions r295, Employers r138, WORK QUEUE `Q-20261127-CYBER64`).
+
+**Ranija bilješka (stanje prije ove dopune):** Nema zakazanih razgovora. SolCrov je odbio prijavu nakon razgovora 07/10 (Dario, 12/10).
 
 ### Follow-up raspored
 
@@ -235,6 +237,13 @@ Izvor istine je kartica APPLIED.
 ---
 
 ## Dnevnik
+
+### 27/11/2026 · Codex · Cyber64 — reaktivirani kontakt i zahtjev za CV
+
+- Na izravan Darijev zahtjev, prema dostavljenoj LinkedIn prepisci, evidentiran postojeći inbound kontakt za B2B Marketing Expert. Lipanjska komunikacija sačuvana kao povijest; 25/11 kontakt reaktiviran, 27/11 zatražen CV.
+- **Aktualno:** rola još nije službeno otvorena; Dario zainteresiran. Predložen 30-min uvodni video poziv u tjednu 30/11–04/12, termin nije potvrđen. CV nije potvrđeno poslan. Sadržaj privatne prepiske čuva se u Work, bez objave cijelog prijepisa u javnom repou.
+- **Tablica, upisano i ponovno pročitano (2026-11-27T13:07:42.282Z):** Found positions **r295**; Employers **r138**; WORK QUEUE **r6** (`Q-20261127-CYBER64`, QUEUED / Dario); ACTIVITY LOG **r96** (`CODEX-20261127-CYBER64-REFRESH`). Provjereni dedupe, vrijednosti i validacije.
+- **Preskočeno:** APPLIED — nema potvrde slanja CV-a; Base/All — nema promjene tagova/scoringa; povijesni audit od 17/11 ostaje presjek. Stupac Y u Found positions i postojeći redovi nisu mijenjani. W-003 / Front B nije diran. Sljedeće: Dario šalje aktualni CV postojećim LinkedIn razgovorom, zatim zabilježiti verziju/datum slanja i potvrđeni termin. Nije poslana poruka ni prijava.
 
 ### 20/11/2026 · Dario / Claude · EOJN mapa na Driveu, AURORA grupa 2
 - **Dario:** sve vezano za EOJN ide u novu Drive mapu EOJN; napravio je podmapu Aurora i u mapu stavio tehničke specifikacije METRIS (izmjena 03/11) i dva obrasca izjave o iskustvu stručnjaka. UPUTE §9: dodana EOJN mapa.
